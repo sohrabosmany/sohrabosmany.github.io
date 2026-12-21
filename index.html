@@ -14,7 +14,7 @@
   <script>
     try { if (localStorage.getItem('so-theme') === 'light') document.documentElement.dataset.theme = 'light' } catch {}
   </script>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script src="main.js?v=3" defer></script>
 </head>
 <body>
@@ -138,11 +138,16 @@
     </section>
 
     <section class="section" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <div class="education">
-        <span class="logo"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg></span>
-        <p class="position"><strong>B.S. in Computer Science</strong><span>University of Washington</span></p>
-        <span class="dates">Apr 2021 – Aug 2025</span>
+      <div>
+        <h2 id="education-title">Education</h2>
+        <div class="education">
+          <span class="logo"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg></span>
+          <p class="position"><strong>B.S. in Computer Science</strong><span>University of Washington</span></p>
+          <span class="dates">Apr 2021 – Aug 2025</span>
+        </div>
+      </div>
+      <div class="campus">
+        <img class="ink" src="assets/suzzallo.svg" width="1200" height="540" loading="lazy" alt="Blue ink sketch of Suzzallo Library at the University of Washington, framed by cherry blossoms and evergreens.">
       </div>
     </section>
 
