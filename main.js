@@ -16,7 +16,7 @@ function setTheme(night) {
   root.dataset.theme = night ? 'dark' : 'light'
   theme.title = night ? 'Switch to light mode' : 'Switch to dark mode'
   theme.setAttribute('aria-label', theme.title)
-  select('meta[name="theme-color"]').content = night ? '#0d1827' : '#ffffff'
+  select('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue('--paper').trim()
   select('meta[name="color-scheme"]').content = root.dataset.theme
 }
 setTheme(root.dataset.theme === 'dark')
@@ -47,7 +47,7 @@ document.addEventListener('keydown', event => {
     menu.focus()
   }
 })
-matchMedia('(max-width: 600px)').addEventListener('change', () => showMenu(false))
+matchMedia('(max-width: 730px)').addEventListener('change', () => showMenu(false))
 
 let scheduled = false
 function updateNavigation() {
@@ -59,7 +59,9 @@ function updateNavigation() {
     if (section.getBoundingClientRect().top <= trigger) active = index
   })
   if (scrollY + innerHeight >= root.scrollHeight - 2) {
-    active = location.hash === '#projects' && sections[2].getBoundingClientRect().top >= header.offsetHeight - 2 ? 2 : 3
+    const target = links.findIndex(link => link.hash === location.hash)
+    active = target >= 0 && sections[target].getBoundingClientRect().top >= header.offsetHeight - 2
+      ? target : sections.length - 1
   }
   links.forEach((link, index) => {
     if (active === index) link.setAttribute('aria-current','location')
