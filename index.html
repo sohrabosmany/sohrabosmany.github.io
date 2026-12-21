@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Sohrab Osmany is a software engineer in Seattle working on backend systems at Chewy. Explore his experience, research, and machine learning projects.">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0d1827">
+  <meta name="color-scheme" content="dark">
   <title>Sohrab Osmany · Software Engineer</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/seattle.webp" as="image">
   <script>
-    try { if (localStorage.getItem('so-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+    try { if (localStorage.getItem('so-theme') === 'light') document.documentElement.dataset.theme = 'light' } catch {}
   </script>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="main.js?v=3" defer></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -39,11 +39,12 @@
       <nav id="navigation" aria-label="Main">
         <a href="#about" aria-current="location">About</a>
         <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="header-tools">
-        <button class="icon-button theme" aria-label="Switch to dark mode">
+        <button class="icon-button theme" aria-label="Switch to light mode">
           <svg class="icon light-icon" aria-hidden="true"><use href="#moon"/></svg>
           <svg class="icon dark-icon" aria-hidden="true"><use href="#sun"/></svg>
         </button>
@@ -60,7 +61,7 @@
         <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Seattle, WA</p>
         <h1 id="name">Sohrab Osmany<span>.</span></h1>
         <p class="role">Software Engineer at <a href="#chewy">Chewy</a></p>
-        <p class="bio">I build backend systems for online shopping, from product pages to personalized recommendations.</p>
+        <p class="bio">I build backend systems for Chewy right now, from product pages to personalized recommendations.</p>
         <div class="hero-actions">
           <a class="resume" href="assets/Sohrab_Osmany_Resume.pdf?v=2" rel="noopener" target="_blank">
             <svg class="icon" aria-hidden="true"><use href="#document"/></svg>View résumé
@@ -97,7 +98,7 @@
           </summary>
           <div class="detail">
             <p>I work on Chewy’s product detail pages and the GraphQL API that serves more than 20 storefront teams. For the badges shoppers see on products, I built a pipeline that processes over 7,000 Kafka events a day in AWS.</p>
-            <p class="stack">GraphQL · Kafka · AWS</p>
+            <p class="stack">Java · GraphQL · Kafka · AWS</p>
           </div>
         </details>
         <details>
@@ -134,10 +135,14 @@
           </div>
         </details>
       </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
       <div class="education">
         <span class="logo"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg></span>
-        <p><strong>B.S. in Computer Science</strong><span class="dot"> · </span>University of Washington</p>
-        <span class="dates">Aug 2025</span>
+        <p class="position"><strong>B.S. in Computer Science</strong><span>University of Washington</span></p>
+        <span class="dates">Apr 2021 – Aug 2025</span>
       </div>
     </section>
 
